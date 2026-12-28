@@ -52,7 +52,7 @@ export default function About() {
               <Image src="/logo-skill-nova-labs.png" alt="Skill Nova Labs logo" width={875} height={770} className="h-full w-full object-contain" />
             </div>
             <h3 className="text-xl font-semibold mb-1">Skill Nova Labs</h3>
-            <div className="text-muted text-[13.5px] mb-5">Independent digital studio · Led by Shasmeen Zahra &amp; Ahad</div>
+            <div className="text-muted text-[13.5px] mb-5">Independent digital studio · Led by Shasmeen Zahra &amp; Abdul Ahad</div>
             <div className="flex gap-2.5 justify-center flex-wrap">
               <a href="https://www.linkedin.com/in/skillnovalabs/" target="_blank" rel="noopener noreferrer" className="text-[12.5px] px-3.5 py-1.5 border border-line rounded-full text-muted hover:border-teal hover:text-teal transition-colors flex items-center gap-1.5">
                 <IconLinkedIn className="w-3.5 h-3.5" /> LinkedIn
@@ -75,7 +75,7 @@ export default function About() {
               Our work is built with modern tools including <strong className="text-ink">React, Next.js, TypeScript, and Python/LangChain</strong>. That technical foundation allows us to create fast websites, custom web applications, AI chatbots, automations, dashboards, and digital systems that are made for real business needs.
             </p>
             <p className="text-muted leading-[1.75] text-[15px] mb-4">
-              Skill Nova Labs is personal by design. Shasmeen Zahra and Ahad lead the work directly, keeping communication simple and accountability clear from the first conversation to final delivery. Clients get focused attention, honest guidance, and partners who understand both the creative and technical sides of their project.
+              Skill Nova Labs is personal by design. Shasmeen Zahra and Abdul Ahad lead the work directly, keeping communication simple and accountability clear from the first conversation to final delivery. Clients get focused attention, honest guidance, and partners who understand both the creative and technical sides of their project.
             </p>
 
             <h2 className="font-display font-bold text-2xl mt-11 mb-[18px]">What the studio brings together</h2>
