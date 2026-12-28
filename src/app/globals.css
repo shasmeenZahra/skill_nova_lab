@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-deep: #0b0d11;
+  --color-panel: #10151b;
+  --color-panel-2: #171d25;
+  --color-teal: #4ce0d2;
+  --color-violet: #8b7fff;
+  --color-amber: #f4c95d;
+  --color-ink: #f7f7fb;
+  --color-muted: #9aa3b2;
+  --color-line: rgba(247, 247, 251, 0.1);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(76, 224, 210, 0.08), transparent 25%),
+    radial-gradient(circle at right, rgba(139, 127, 255, 0.07), transparent 30%),
+    var(--color-deep);
+  color: var(--color-ink);
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.site-header {
+  background: rgba(11, 13, 17, 0.82);
+}
+
+.theme-icon-light {
+  display: none;
+}
+
+html.light .theme-icon-light {
+  display: block;
+}
+
+html.light .theme-icon-dark {
+  display: none;
+}
+
+html.light {
+  --color-deep: #f4f7fb;
+  --color-panel: #ffffff;
+  --color-panel-2: #e9eef5;
+  --color-ink: #17202b;
+  --color-muted: #5d6878;
+  --color-line: rgba(23, 32, 43, 0.12);
+}
+
+html.light .text-ink {
+  color: #17202b;
+}
+
+html.light .text-muted {
+  color: #5d6878;
+}
+
+html.light .bg-deep {
+  background-color: #f4f7fb;
+}
+
+html.light .bg-panel {
+  background-color: #ffffff;
+}
+
+html.light .bg-panel-2 {
+  background-color: #e9eef5;
+}
+
+html.light .border-line {
+  border-color: rgba(23, 32, 43, 0.12);
+}
+
+html.light body {
+  background:
+    radial-gradient(circle at top, rgba(76, 224, 210, 0.13), transparent 28%),
+    radial-gradient(circle at right, rgba(139, 127, 255, 0.11), transparent 32%),
+    var(--color-deep);
+}
+
+html.light .site-header {
+  background: rgba(255, 255, 255, 0.86);
+}
+
+::selection {
+  background: rgba(76, 224, 210, 0.7);
+  color: #0b0d11;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.grad-text {
+  background: linear-gradient(120deg, #4ce0d2, #8b7fff, #f4c95d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+main {
+  isolation: isolate;
+}
+
+.panel-soft {
+  background: linear-gradient(180deg, rgba(16, 21, 27, 0.9), rgba(12, 15, 18, 0.96));
+  border: 1px solid rgba(247, 247, 251, 0.08);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+html.light .panel-soft {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(239, 244, 249, 0.96));
+  border-color: rgba(23, 32, 43, 0.1);
+  box-shadow: 0 20px 60px rgba(47, 73, 105, 0.1);
+}
+
+.luxury-button {
+  box-shadow: 0 18px 30px rgba(76, 224, 210, 0.18);
+}
+
+.luxury-button:hover {
+  box-shadow: 0 22px 40px rgba(139, 127, 255, 0.22);
+}
