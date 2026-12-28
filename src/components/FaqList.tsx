@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: "How long does a typical project take?",
-    a: "A simple website usually takes 3–7 days, and design work runs 1–3 days per batch, depending on scope.",
+    a: "Timing depends on the project scope. We discuss requirements first and share a realistic estimate before work begins.",
   },
   {
     q: "How does payment work?",
@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "Can I get a free trial before committing?",
-    a: "For any project, a quick call to discuss scope comes first, so you know exactly what to expect before any payment.",
+    a: "We discuss the project scope first, so you know what to expect before making a commitment.",
   },
 ];
 

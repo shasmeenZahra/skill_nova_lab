@@ -31,8 +31,8 @@ export default function Header() {
     <header className="site-header fixed left-0 top-0 z-100 w-full px-[6vw] py-4 backdrop-blur-xl">
       <div className="mx-auto flex w-full max-w-[1200px] items-center justify-between gap-5">
         <Link href="/" className="flex shrink-0 items-center gap-2.5 text-lg font-display font-semibold tracking-tight" onClick={() => setOpen(false)}>
-          <Image src="/logo.jpeg" alt="Skillnova logo" width={40} height={40} className="h-10 w-10 rounded-[11px] object-cover" priority />
-          <span className="text-ink">Skillnova</span>
+          <Image src="/logo-skill-nova-labs.png" alt="Skill Nova Labs logo" width={40} height={40} className="h-10 w-10 rounded-[11px] object-cover" priority />
+          <span className="text-ink">Skill Nova Labs</span>
         </Link>
 
         <nav

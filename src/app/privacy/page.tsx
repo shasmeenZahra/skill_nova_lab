@@ -2,7 +2,7 @@
 
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Privacy Policy — Skillnova" };
+export const metadata: Metadata = { title: "Privacy Policy — Skill Nova Labs" };
 
 export default function PrivacyPage() {
   return (

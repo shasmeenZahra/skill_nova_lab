@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaPhone, FaWhatsapp } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
 import { FaRobot } from "react-icons/fa6";
 import ContactForm from "@/components/ContactForm";
 import FaqList from "@/components/FaqList";
 
-export const metadata: Metadata = { title: "Contact — Skillnova" };
+export const metadata: Metadata = { title: "Contact — Skill Nova Labs" };
 
 const methods = [
   { Icon: SiGmail, label: "skillsnova@gmail.com", href: "mailto:skillsnova@gmail.com" },
-  { Icon: FaPhone, label: "03213188400", href: "tel:03213188400" },
-  { Icon: FaWhatsapp, label: "Chat on WhatsApp", href: "https://wa.me/923213188400" },
   { Icon: FaLinkedinIn, label: "LinkedIn", href: "https://www.linkedin.com/in/skillnovalabs/" },
   { Icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/skillnovalabs/" },
   { Icon: FaFacebookF, label: "Facebook", href: "https://www.facebook.com/profile.php?id=61577949755918" },
@@ -34,7 +32,11 @@ export default function Contact() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-[60px]">
           <div>
             <h2 className="font-display font-bold text-[clamp(28px,4vw,42px)] mb-[18px]">Reach out directly</h2>
-            <p className="text-muted leading-relaxed mb-7">Pick whichever way is easiest — phone, email, WhatsApp, or the form. All of them reach the same place.</p>
+            <p className="text-muted leading-relaxed mb-5">Send a project enquiry through the form, or reach out through email and social channels.</p>
+            <a href="https://wa.me/923213188400" target="_blank" rel="noopener noreferrer" className="mb-7 inline-flex items-center gap-2.5 rounded-xl border border-[#25D366]/30 bg-[#25D366]/5 px-4 py-3 text-[14px] text-ink transition-colors hover:border-[#25D366]">
+              <FaWhatsapp className="h-4 w-4 text-[#25D366]" />
+              For a quick reply, message us on WhatsApp.
+            </a>
             <div className="flex flex-col gap-4">
               {methods.map((m) => {
                 const content = (

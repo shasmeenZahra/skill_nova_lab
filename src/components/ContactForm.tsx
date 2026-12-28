@@ -98,7 +98,7 @@ export default function ContactForm() {
           required
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          placeholder="Tell me a bit about what you're looking for..."
+          placeholder="Tell us a bit about what you're looking for..."
           className="bg-panel-2 border border-line rounded-[10px] px-3.5 py-3 text-sm text-ink resize-none focus:outline-none focus:border-teal"
         />
       </div>

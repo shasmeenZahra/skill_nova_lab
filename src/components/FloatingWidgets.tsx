@@ -19,7 +19,7 @@ export default function FloatingWidgets() {
   const [messages, setMessages] = useState<Message[]>([
     {
       who: "bot",
-      text: "Hi! I can answer quick questions about services, pricing, or how to get started. What would you like to know?",
+      text: "Hi! We can answer quick questions about services, pricing, or how to get started. What would you like to know?",
     },
   ]);
 
@@ -55,7 +55,7 @@ export default function FloatingWidgets() {
         href="https://wa.me/923213188400"
         target="_blank"
         rel="noopener noreferrer"
-        title="Chat with Skillnova on WhatsApp"
+        title="Chat with Skill Nova Labs on WhatsApp"
         className="fixed z-200 bottom-[26px] right-[98px] max-[520px]:right-[26px] max-[520px]:bottom-[96px] w-[60px] h-[60px] rounded-full bg-[#25D366] flex items-center justify-center text-white shadow-[0_8px_24px_rgba(37,211,102,0.4)] transition-transform hover:scale-[1.06]"
       >
         <FaWhatsapp className="h-6 w-6" />
@@ -74,8 +74,8 @@ export default function FloatingWidgets() {
           <div className="px-[18px] py-4 border-b border-line flex items-center gap-2.5">
             <span className="w-2 h-2 rounded-full bg-teal shadow-[0_0_8px_var(--color-teal)]" />
             <div>
-              <b className="text-sm block">Skillnova Assistant</b>
-              <span className="text-[11.5px] text-muted">Ask anything · Call: <a href="tel:03213188400" className="hover:text-teal">03213188400</a></span>
+              <b className="text-sm block">Skill Nova Labs Assistant</b>
+              <span className="text-[11.5px] text-muted">Ask anything about our services</span>
             </div>
           </div>
 

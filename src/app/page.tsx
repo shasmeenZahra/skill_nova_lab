@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { IconCode, IconPalette } from "@/components/icons";
 
 const services = [
@@ -24,11 +25,11 @@ const services = [
   },
 ];
 
-const stats = [
-  { num: "50+", lbl: "Projects delivered" },
-  { num: "3+", lbl: "Years of execution" },
-  { num: "2", lbl: "Disciplines, one studio" },
-  { num: "24h", lbl: "Typical response time" },
+const studioBenefits = [
+  "Clear communication",
+  "Focused collaboration",
+  "Work shaped around your goals",
+  "Thoughtful handoff",
 ];
 
 const reasons = [
@@ -39,7 +40,7 @@ const reasons = [
   },
   {
     title: "Direct accountability",
-    text: "You work with one partner throughout the process, which keeps the project efficient, consistent, and fully aligned with your goals.",
+    text: "You work directly with the person leading the project, keeping the process efficient, consistent, and aligned with your goals.",
     icon: "A",
   },
   {
@@ -49,31 +50,10 @@ const reasons = [
   },
 ];
 
-const testimonials = [
-  {
-    quote: "Delivered exactly what we asked for, on time, and explained every step clearly.",
-    initial: "A",
-    name: "Small Business Owner",
-    role: "Website project",
-  },
-  {
-    quote: "Built us an AI chatbot that actually understands our customers. Setup was seamless.",
-    initial: "H",
-    name: "E-commerce Founder",
-    role: "AI automation",
-  },
-  {
-    quote: "Our social media posts finally look consistent and professional. Quick turnaround too.",
-    initial: "R",
-    name: "Startup Founder",
-    role: "Design package",
-  },
-];
-
 const caseStudies = [
-  { type: "Restaurant website", title: "The Urban Grill", text: "A premium restaurant experience with story, menu, reservation flow, and social proof designed to turn visits into bookings.", href: "https://the-urban-grill.vercel.app/" },
-  { type: "Ed-tech platform", title: "CodeVerse Academy", text: "A focused learning platform for young people exploring web development and AI through a clear, approachable digital experience.", href: "https://codeverse-lake.vercel.app/" },
-  { type: "Software house", title: "Ghouri Nexus", text: "A multi-page business presence bringing services, portfolio work, and contact journeys together under one sharper brand experience.", href: "https://ghouri-nexus-2.vercel.app/" },
+  { type: "Concept project · Restaurant website", title: "The Urban Grill", text: "Designed and built a restaurant website with a menu, reservation flow, and dining-focused visual direction.", image: "/projects/urban-grill.png", href: "https://the-urban-grill.vercel.app/" },
+  { type: "Concept project · Learning platform", title: "CodeVerse Academy", text: "Created a learning-platform concept with course discovery, project showcases, and clear paths for students.", image: "/projects/codeverse-academy.png", href: "https://codeverse-lake.vercel.app/" },
+  { type: "Concept project · Software studio", title: "Ghouri Nexus", text: "Designed a software-house concept to present services, gaming work, and contact paths in one cohesive experience.", image: "/projects/ghouri-nexus.png", href: "https://ghouri-nexus-2.vercel.app/" },
 ];
 
 export default function Home() {
@@ -89,7 +69,7 @@ export default function Home() {
               Digital systems, design, and strategy built for <span className="grad-text">brands ready to grow</span>.
             </h1>
             <p className="mt-6 max-w-[620px] text-[clamp(15px,2vw,19px)] leading-relaxed text-muted">
-              Skillnova helps businesses build professional websites, smarter AI workflows, and stronger brand experiences that feel premium, trustworthy, and conversion-focused.
+              Skill Nova Labs helps businesses build professional websites, smarter AI workflows, and stronger brand experiences that feel premium, trustworthy, and conversion-focused.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <Link href="/services" className="luxury-button rounded-full bg-gradient-to-r from-[#4ce0d2] to-[#8b7fff] px-[30px] py-[14px] text-sm font-semibold text-[#11151b]">
@@ -101,9 +81,9 @@ export default function Home() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-6 text-[12px] text-muted">
-              <span>Trusted by founders, startups & growing businesses</span>
+              <span>For founders, startups & growing businesses</span>
               <span className="h-1 w-1 rounded-full bg-white/30" />
-              <span>50+ projects delivered</span>
+              <span>Thoughtful digital work, built around your goals</span>
             </div>
           </div>
 
@@ -118,22 +98,18 @@ export default function Home() {
 
             <div className="grid gap-3 sm:grid-cols-2">
               <div className="rounded-[18px] border border-white/10 bg-white/[0.02] p-4">
-                <div className="mb-2 text-[11px] uppercase tracking-[2px] text-amber">01</div>
                 <div className="font-medium text-ink">Brand systems</div>
                 <div className="mt-1 text-[12px] text-muted">Identity, positioning, visual direction</div>
               </div>
               <div className="rounded-[18px] border border-white/10 bg-white/[0.02] p-4">
-                <div className="mb-2 text-[11px] uppercase tracking-[2px] text-amber">02</div>
                 <div className="font-medium text-ink">Web design</div>
                 <div className="mt-1 text-[12px] text-muted">Conversion-focused, premium online presence</div>
               </div>
               <div className="rounded-[18px] border border-white/10 bg-white/[0.02] p-4">
-                <div className="mb-2 text-[11px] uppercase tracking-[2px] text-amber">03</div>
                 <div className="font-medium text-ink">AI workflows</div>
                 <div className="mt-1 text-[12px] text-muted">Chatbots, automations, operational tools</div>
               </div>
               <div className="rounded-[18px] border border-white/10 bg-white/[0.02] p-4">
-                <div className="mb-2 text-[11px] uppercase tracking-[2px] text-amber">04</div>
                 <div className="font-medium text-ink">Content design</div>
                 <div className="mt-1 text-[12px] text-muted">Social visuals, reels, and campaign assets</div>
               </div>
@@ -143,11 +119,10 @@ export default function Home() {
       </section>
 
       <div className="border-t border-b border-line px-[6vw] py-[26px]">
-        <div className="mx-auto grid max-w-[1200px] gap-6 text-center md:grid-cols-4">
-          {stats.map((s) => (
-            <div key={s.lbl} className="px-3">
-              <div className="font-display text-[clamp(28px,4vw,42px)] font-bold text-teal">{s.num}</div>
-              <div className="mt-1.5 text-[13px] text-muted">{s.lbl}</div>
+        <div className="mx-auto grid max-w-[1200px] gap-6 text-center sm:grid-cols-2 lg:grid-cols-4">
+          {studioBenefits.map((benefit) => (
+            <div key={benefit} className="px-3 text-[14px] font-medium text-muted">
+              {benefit}
             </div>
           ))}
         </div>
@@ -156,7 +131,7 @@ export default function Home() {
       <section className="px-[6vw] py-[100px]">
         <div className="mx-auto max-w-[1200px]">
           <div className="mb-14 max-w-[640px]">
-            <div className="mb-3.5 text-[13px] tracking-[3px] uppercase text-amber">What I do</div>
+            <div className="mb-3.5 text-[13px] tracking-[3px] uppercase text-amber">What we do</div>
             <h2 className="font-display text-[clamp(28px,4vw,44px)] font-bold leading-tight text-ink">
               A focused studio for design, development, and digital growth.
             </h2>
@@ -208,34 +183,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="px-[6vw] py-[100px]">
-        <div className="mx-auto max-w-[1200px]">
-          <div className="mx-auto mb-14 max-w-[640px] text-center">
-            <div className="mb-3.5 text-[13px] tracking-[3px] uppercase text-amber">Feedback</div>
-            <h2 className="font-display text-[clamp(28px,4vw,44px)] font-bold leading-tight text-ink">
-              What clients say after working together.
-            </h2>
-          </div>
-          <div className="grid gap-6 md:grid-cols-3">
-            {testimonials.map((t) => (
-              <div key={t.name} className="rounded-[18px] border border-white/10 bg-panel p-[30px]">
-                <div className="mb-3.5 text-sm text-amber">★★★★★</div>
-                <p className="mb-[18px] text-[14px] leading-relaxed italic text-ink">&ldquo;{t.quote}&rdquo;</p>
-                <div className="flex items-center gap-2.5">
-                  <div className="flex h-[38px] w-[38px] items-center justify-center rounded-full bg-gradient-to-br from-[#4ce0d2] to-[#8b7fff] font-bold text-sm text-[#11151b]">
-                    {t.initial}
-                  </div>
-                  <div>
-                    <div className="text-[13.5px] font-semibold text-ink">{t.name}</div>
-                    <div className="text-xs text-muted">{t.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="px-[6vw] py-[70px]">
         <div className="mx-auto max-w-[1200px]">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-5">
@@ -247,7 +194,10 @@ export default function Home() {
           </div>
           <div className="grid gap-6 md:grid-cols-3">
             {caseStudies.map((study) => (
-              <a key={study.title} href={study.href} target="_blank" rel="noopener noreferrer" className="panel-soft group rounded-[20px] p-7 transition-transform duration-200 hover:-translate-y-1">
+              <a key={study.title} href={study.href} target="_blank" rel="noopener noreferrer" className="panel-soft group rounded-[20px] p-6 transition-transform duration-200 hover:-translate-y-1">
+                <div className="mb-5 aspect-[16/10] overflow-hidden rounded-[14px] border border-white/10">
+                  <Image src={study.image} alt={`${study.title} concept project screenshot`} width={1440} height={1000} className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]" />
+                </div>
                 <div className="mb-5 text-[11px] uppercase tracking-[2px] text-teal">{study.type}</div>
                 <h3 className="mb-3 font-display text-[23px] font-semibold text-ink">{study.title}</h3>
                 <p className="text-[14px] leading-relaxed text-muted">{study.text}</p>
@@ -263,7 +213,7 @@ export default function Home() {
           <p className="font-display text-[clamp(20px,3vw,34px)] font-semibold leading-snug text-ink">
             Great brands are built with strategy, clarity, and quality. <span className="grad-text">Let&rsquo;s build yours.</span>
           </p>
-          <div className="mt-5 text-[13px] text-muted">— Skillnova</div>
+          <div className="mt-5 text-[13px] text-muted">— Skill Nova Labs</div>
         </div>
       </div>
     </>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { IconCode, IconBot, IconArrowRight } from "@/components/icons";
 
-export const metadata: Metadata = { title: "Development & AI — Skillnova" };
+export const metadata: Metadata = { title: "Development & AI — Skill Nova Labs" };
 
 const deliverables = [
   "Custom websites & landing pages",
@@ -14,10 +14,10 @@ const deliverables = [
 ];
 
 const process = [
-  { step: "01", title: "Discovery", text: "We define the goal, audience, functionality, and business outcome before design or build begins." },
-  { step: "02", title: "Design & planning", text: "We shape the user journey and technical structure so the experience feels premium and clear." },
-  { step: "03", title: "Build & integrate", text: "Development, AI logic, and system integrations come together in one coordinated workflow." },
-  { step: "04", title: "Launch & refine", text: "Everything is tested, reviewed, and optimized for launch and long-term performance." },
+  { title: "Discovery", text: "We define the goal, audience, functionality, and business outcome before design or build begins." },
+  { title: "Design & planning", text: "We shape the user journey and technical structure so the experience feels premium and clear." },
+  { title: "Build & integrate", text: "Development, AI logic, and system integrations come together in one coordinated workflow." },
+  { title: "Launch & refine", text: "We test, review, and optimize everything for launch and long-term performance." },
 ];
 
 export default function DevelopmentAIPage() {
@@ -69,8 +69,7 @@ export default function DevelopmentAIPage() {
           </div>
           <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {process.map((item) => (
-              <div key={item.step} className="panel-soft rounded-[20px] p-6">
-                <div className="mb-4 font-display text-[28px] font-bold text-teal">{item.step}</div>
+              <div key={item.title} className="panel-soft rounded-[20px] p-6">
                 <h3 className="mb-3 text-lg font-semibold text-ink">{item.title}</h3>
                 <p className="text-[14px] leading-relaxed text-muted">{item.text}</p>
               </div>

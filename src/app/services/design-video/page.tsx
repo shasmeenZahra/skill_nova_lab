@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { IconPalette, IconArrowRight } from "@/components/icons";
 
-export const metadata: Metadata = { title: "Design & Video — Skillnova" };
+export const metadata: Metadata = { title: "Design & Video — Skill Nova Labs" };
 
 const services = [
   "Brand identity & direction",
@@ -14,10 +14,10 @@ const services = [
 ];
 
 const workflow = [
-  { step: "01", title: "Positioning", text: "We clarify the visual direction, audience perception, and emotional tone of the brand." },
-  { step: "02", title: "Creative concept", text: "We build the core idea and system that makes the work feel premium and memorable." },
-  { step: "03", title: "Production", text: "Assets, videos, and design materials are shaped for clear communication across channels." },
-  { step: "04", title: "Optimization", text: "We refine outputs for conversion, consistency, and stronger brand recognition." },
+  { title: "Positioning", text: "We clarify the visual direction, audience perception, and emotional tone of the brand." },
+  { title: "Creative concept", text: "We build the core idea and system that makes the work feel premium and memorable." },
+  { title: "Production", text: "We shape assets, videos, and design materials for clear communication across channels." },
+  { title: "Optimization", text: "We refine outputs for conversion, consistency, and stronger brand recognition." },
 ];
 
 export default function DesignVideoPage() {
@@ -69,8 +69,7 @@ export default function DesignVideoPage() {
           </div>
           <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {workflow.map((item) => (
-              <div key={item.step} className="panel-soft rounded-[20px] p-6">
-                <div className="mb-4 font-display text-[28px] font-bold text-violet">{item.step}</div>
+              <div key={item.title} className="panel-soft rounded-[20px] p-6">
                 <h3 className="mb-3 text-lg font-semibold text-ink">{item.title}</h3>
                 <p className="text-[14px] leading-relaxed text-muted">{item.text}</p>
               </div>

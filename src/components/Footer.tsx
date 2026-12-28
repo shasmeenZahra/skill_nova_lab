@@ -14,8 +14,8 @@ export default function Footer() {
   return (
     <footer className="relative z-10 border-t border-line px-[6vw] py-11 flex flex-wrap items-center justify-between gap-4 text-muted text-[13px]">
       <div className="flex items-center gap-2.5">
-        <Image src="/logo.jpeg" alt="Skillnova logo" width={36} height={36} className="h-9 w-9 rounded-[9px] object-cover" />
-        <span className="text-ink">Skillnova</span>
+        <Image src="/logo-skill-nova-labs.png" alt="Skill Nova Labs logo" width={36} height={36} className="h-9 w-9 rounded-[9px] object-cover" />
+        <span className="text-ink">Skill Nova Labs</span>
       </div>
       <div className="flex items-center gap-3.5 flex-wrap">
         {socials.map(({ href, label, Icon, hoverClass }) => (
